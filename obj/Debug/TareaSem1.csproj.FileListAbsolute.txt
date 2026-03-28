@@ -1,0 +1,7 @@
+C:\Users\diava\OneDrive\Escritorio\taller 2026-1\ejercicios\Tarea\TareaSem1\bin\Debug\TareaSem1.exe.config
+C:\Users\diava\OneDrive\Escritorio\taller 2026-1\ejercicios\Tarea\TareaSem1\bin\Debug\TareaSem1.exe
+C:\Users\diava\OneDrive\Escritorio\taller 2026-1\ejercicios\Tarea\TareaSem1\bin\Debug\TareaSem1.pdb
+C:\Users\diava\OneDrive\Escritorio\taller 2026-1\ejercicios\Tarea\TareaSem1\obj\Debug\TareaSem1.csproj.AssemblyReference.cache
+C:\Users\diava\OneDrive\Escritorio\taller 2026-1\ejercicios\Tarea\TareaSem1\obj\Debug\TareaSem1.csproj.CoreCompileInputs.cache
+C:\Users\diava\OneDrive\Escritorio\taller 2026-1\ejercicios\Tarea\TareaSem1\obj\Debug\TareaSem1.exe
+C:\Users\diava\OneDrive\Escritorio\taller 2026-1\ejercicios\Tarea\TareaSem1\obj\Debug\TareaSem1.pdb
